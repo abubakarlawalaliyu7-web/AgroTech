@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="Fontawesome/css/all.css">
+</head>
+
+<body>
+
+ 
+<nav class="min-h-18 flex items-center justify-between px-5 md:px-8 shadow sticky top-0 bg-white z-50">
+
+    
+    <div class="flex gap-1 text-lg md:text-xl font-bold">
+        <h2 class="text-green-700">AGROBASE</h2>
+        <h2 class="text-orange-600">CAPITAL</h2>
+    </div>
+
+    
+    <div class="hidden md:flex gap-6 text-gray-500 font-semibold">
+        <a href="Marketplace.html" class="hover:text-orange-700">Marketplace</a>
+        <a href="contactus.html" class="hover:text-orange-700">Contact Us</a>
+        <a href="aboutus.html" class="hover:text-orange-700">About Us</a>
+    </div>
+
+    <div class="hidden md:flex gap-3 items-center">
+        <a href="signin.html">
+            <button class="text-gray-600 font-semibold hover:text-orange-700">
+                Sign In
+            </button>
+        </a>
+
+        <a href="signin.html">
+            <button class="bg-green-600 hover:bg-green-800 py-3 px-8 font-semibold text-white rounded-full">
+                Get Started
+            </button>
+        </a>
+    </div>
+
+    <!-- MOBILE MENU ICON -->
+    <div class="flex md:hidden items-center gap-4">
+        <a href="signin.html" class="text-green-700 font-semibold text-sm">
+            Sign In
+        </a>
+
+        <button class="text-2xl text-gray-600">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </div>
+
+</nav>
+
+    
+    <div class="py-16 md:py-24 px-5 sm:px-10 md:px-16 lg:px-25 w-full lg:max-w-5xl">
+
+        <div class="flex flex-wrap gap-2 text-4xl sm:text-5xl md:text-6xl">
+            <h2>Let's grow</h2>
+            <h2 class="text-green-800 font-bold">together.</h2>
+        </div>
+
+        <p class="text-gray-400 pt-5 text-base md:text-lg">
+            Whether you are a farmer looking for wider markets, a buyer seeking reliable supply, or a partner wanting to collaborate—we would love to hear from you.
+        </p>
+
+    </div>
+
+    <hr class="mx-5 sm:mx-10 md:mx-20 lg:mx-35 text-gray-200">
+
+
+   
+    <div class="flex flex-col lg:flex-row justify-center gap-10 lg:gap-8 pt-10 pb-18 px-5 sm:px-8">
+
+        <!-- CONTACT INFORMATION -->
+        <div class="w-full lg:w-auto lg:px-5">
+
+            <h4 class="text-gray-400 font-semibold pb-4">Contact Information</h4>
+
+            <!-- EMAIL -->
+            <div class="border border-gray-300 w-full sm:max-w-100 min-h-22 rounded-3xl pt-3 px-5 mt-4 flex gap-2">
+
+                <div class="rounded-xl w-10 h-10 bg-gray-100 mt-2 shrink-0">
+                    <i class="fa-regular fa-envelope text-xl text-gray-500 px-2.5 pt-2.5"></i>
+                </div>
+
+                <div>
+                    <h4 class="pb-1">Email Us</h4>
+                    <a href="mailto:hello@agrobasecapital.com" class="text-gray-500 break-all">
+                        hello@agrobasecapital.com
+                    </a>
+                </div>
+
+            </div>
+
+
+            <!-- PHONE -->
+            <div class="border border-gray-300 w-full sm:max-w-100 min-h-22 rounded-3xl pt-3 px-5 mt-4 flex gap-2">
+
+                <div class="rounded-xl w-10 h-10 bg-gray-100 mt-2 shrink-0">
+                    <i class="fa-solid fa-phone text-xl text-gray-500 px-2.5 pt-2.5"></i>
+                </div>
+
+                <div>
+                    <h4 class="pb-1">Call Us</h4>
+                    <a href="tel:+2348000000000" class="text-gray-500">
+                        +234 (0) 800 000 0000
+                    </a>
+                </div>
+
+            </div>
+
+
+            <!-- IMAGE -->
+            <div class="border border-gray-300 rounded-3xl w-full sm:max-w-100 h-52 flex justify-center items-center mt-10 p-2">
+
+                <img src="picture/photo-1574943320219-553eb213f72d.avif"
+                     alt="Agricultural field"
+                     class="h-full w-full object-cover rounded-3xl">
+
+            </div>
+
+        </div>
+
+
+        <!-- SEND MESSAGE FORM -->
+        <div class="w-full lg:max-w-140">
+
+            <h4 class="text-gray-400 font-semibold pb-4">Send a Message</h4>
+
+            <form action="" class="w-full border border-gray-300 rounded-xl bg-gray-100 px-4 sm:px-8 pt-6 pb-8">
+
+                <!-- FIRST AND LAST NAME -->
+                <div class="flex flex-col sm:flex-row gap-5">
+
+                    <div class="w-full">
+                        <label for="firstname">First Name</label><br>
+
+                        <input type="text"
+                               id="firstname"
+                               placeholder="John"
+                               class="w-full h-10 border border-gray-300 rounded-xl bg-white px-3">
+                    </div>
+
+                    <div class="w-full">
+                        <label for="lastname">Last Name</label><br>
+
+                        <input type="text"
+                               id="lastname"
+                               placeholder="Doe"
+                               class="w-full h-10 border border-gray-300 rounded-xl bg-white px-3">
+                    </div>
+
+                </div>
+
+
+                <!-- EMAIL -->
+                <div class="pt-5">
+
+                    <label for="email">Email Address</label><br>
+
+                    <input type="email"
+                           id="email"
+                           placeholder="john@example.com"
+                           class="w-full h-10 border border-gray-300 rounded-xl bg-white px-3">
+
+                </div>
+
+
+                <!-- ROLE -->
+                <div class="pt-5">
+
+                    <label for="role">I am a...</label><br>
+
+                    <input type="text"
+                           id="role"
+                           placeholder="Select your role"
+                           class="w-full h-10 border border-gray-300 rounded-xl bg-white px-3">
+
+                </div>
+
+
+                <!-- MESSAGE -->
+                <div class="pt-5">
+
+                    <label for="message">Message</label><br>
+
+                    <textarea id="message"
+                              placeholder="How can we help you?"
+                              class="w-full h-40 border border-gray-300 rounded-xl bg-white p-3 resize-none"></textarea>
+
+                </div>
+
+
+                <!-- BUTTON -->
+                <div class="pt-6">
+
+                    <button type="submit"
+                            class="bg-green-700 hover:bg-green-800 text-white px-9 py-3 rounded-xl w-full sm:w-auto">
+                        Send Message
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+   
+    <div class="bg-emerald-950 text-white px-6 md:px-10 py-12">
+
+        <div class="flex flex-col md:flex-row justify-between gap-10">
+
+            <!-- COMPANY INFORMATION -->
+            <div class="w-full md:max-w-110">
+
+                <div class="flex gap-2 text-xl font-bold pb-6">
+                    <h4 class="text-lime-700">Agrobase</h4>
+                    <h4 class="text-orange-500">Capital</h4>
+                </div>
+
+                <p class="text-xs text-gray-400 pb-8 md:pb-20">
+                    A digital marketplace connecting farmers directly with buyers, exporters, manufacturers, and consumers, building wider, better markets for every harvest.
+                </p>
+
+                <p class="text-xs text-gray-500">
+                    © 2026 Agrobase Capital. All rights reserved.
+                </p>
+
+            </div>
+
+
+            <!-- FOOTER LINKS -->
+            <div class="flex flex-col sm:flex-row gap-10 sm:gap-20 md:gap-24">
+
+                <div>
+                    <h3 class="text-white pb-3">Platform</h3>
+
+                    <a href="aboutus.html" class="text-gray-400 text-xs block pb-2">About Us</a>
+                    <a href="#" class="text-gray-400 text-xs block pb-2">Solutions</a>
+                    <a href="Marketplace.html" class="text-gray-400 text-xs block">Marketplace</a>
+                </div>
+
+
+                <div>
+                    <h3 class="text-white pb-3">Contact</h3>
+
+                    <p class="text-gray-400 text-xs pb-2">Abuja & Lagos, Nigeria</p>
+                    <p class="text-gray-400 text-xs">support@agrobasecapital.com</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

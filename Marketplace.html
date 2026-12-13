@@ -1,0 +1,387 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="Fontawesome/css/all.css">
+</head>
+
+<body>
+
+   
+<nav class="min-h-18 flex items-center justify-between px-5 md:px-8 shadow sticky top-0 bg-white z-50">
+
+    
+    <div class="flex gap-1 text-lg md:text-xl font-bold">
+        <h2 class="text-green-700">AGROBASE</h2>
+        <h2 class="text-orange-600">CAPITAL</h2>
+    </div>
+
+   
+    <div class="hidden md:flex gap-6 text-gray-500 font-semibold">
+        <a href="Marketplace.html" class="hover:text-orange-700">Marketplace</a>
+        <a href="contactus.html" class="hover:text-orange-700">Contact Us</a>
+        <a href="aboutus.html" class="hover:text-orange-700">About Us</a>
+    </div>
+
+    
+    <div class="hidden md:flex gap-3 items-center">
+        <a href="signin.html">
+            <button class="text-gray-600 font-semibold hover:text-orange-700">
+                Sign In
+            </button>
+        </a>
+
+        <a href="signin.html">
+            <button class="bg-green-600 hover:bg-green-800 py-3 px-8 font-semibold text-white rounded-full">
+                Get Started
+            </button>
+        </a>
+    </div>
+
+    <!-- MOBILE MENU ICON -->
+    <div class="flex md:hidden items-center gap-4">
+        <a href="signin.html" class="text-green-700 font-semibold text-sm">
+            Sign In
+        </a>
+
+        <button class="text-2xl text-gray-600">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </div>
+
+</nav>
+
+   
+    <div class="flex flex-col md:flex-row min-h-[calc(100vh-65px)]">
+
+        
+        <aside class="w-full md:w-64 shrink-0 p-5 md:p-6 border-b md:border-b-0 md:border-r border-slate-200/70 space-y-8">
+
+          
+            <div>
+                <h3 class="mb-3 text-xs font-bold tracking-wider uppercase text-slate-600">
+                    Categories
+                </h3>
+
+                <ul class="space-y-1 text-sm font-medium">
+                    <li>
+                        <a href="#" class="block px-3 py-2.5 rounded-md bg-slate-200/80 text-slate-700 font-semibold">
+                            All Products
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="block px-3 py-2.5 rounded-md text-slate-600 hover:bg-slate-200/50 hover:text-slate-900 transition-colors">
+                            Grains
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="block px-3 py-2.5 rounded-md text-slate-600 hover:bg-slate-200/50 hover:text-slate-900 transition-colors">
+                            Tubers
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="block px-3 py-2.5 rounded-md text-slate-600 hover:bg-slate-200/50 hover:text-slate-900 transition-colors">
+                            Cash Crops
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="block px-3 py-2.5 rounded-md text-slate-600 hover:bg-slate-200/50 hover:text-slate-900 transition-colors">
+                            Livestock
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="block px-3 py-2.5 rounded-md text-slate-600 hover:bg-slate-200/50 hover:text-slate-900 transition-colors">
+                            Vegetables
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+
+            <!-- Location -->
+            <div>
+                <label for="location" class="block mb-3 text-xs font-bold tracking-wider uppercase text-slate-600">
+                    Location
+                </label>
+
+                <div class="relative">
+                    <select id="location" name="location"
+                        class="w-full px-3.5 py-2.5 pr-10 text-sm text-slate-700 bg-transparent border border-slate-300 rounded-md appearance-none cursor-pointer focus:outline-none focus:border-slate-500">
+
+                        <option value="all">All Locations</option>
+                        <option value="delta">Delta</option>
+                        <option value="enugu">Enugu</option>
+                        <option value="gombe">Gombe</option>
+                        <option value="lagos">Lagos</option>
+                        <option value="abuja">Abuja</option>
+                    </select>
+
+                    <div class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none text-slate-500">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+        </aside>
+
+
+        <!-- MARKETPLACE -->
+        <main class="flex-1 min-w-0 p-4 md:p-8">
+
+            <div class="mb-8">
+                <h1 class="mb-4 text-2xl font-bold text-slate-800">Marketplace</h1>
+
+                <div class="relative max-w-2xl">
+                    <div class="absolute inset-y-0 left-0 flex items-center pl-3.5 pointer-events-none text-slate-400">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg>
+                    </div>
+
+                    <input type="text"
+                        placeholder="Search by product, farmer, category or state..."
+                        class="w-full py-2.5 pl-10 pr-4 text-sm text-slate-700 bg-white border border-slate-200 rounded-md shadow-2xs placeholder:text-slate-400 focus:outline-none focus:border-slate-400">
+                </div>
+            </div>
+
+
+            <!-- PRODUCT CARDS -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+
+                <!-- PRODUCT 1 -->
+                <div class="w-full min-w-0 shadow rounded-2xl pb-4">
+
+                    <img src="picture/3becc740-52ad-4944-87fc-01f2c846d22b_web-for-kids.png"
+                        alt="" class="w-full h-50 object-cover rounded-t-2xl">
+
+                    <div class="mx-5">
+                        <h2 class="font-bold text-lg pt-5">Frederique Ziemann</h2>
+
+                        <div class="flex gap-2 pb-5">
+                            <h2 class="font-bold text-xl">₦3,400</h2>
+                            <p class="font-semibold text-xs pt-2 text-gray-400">per Head</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-2 pb-1 mx-5">
+                        <i class="fa-solid fa-tractor text-orange-800 text-xs pt-1.5"></i>
+                        <h3 class="text-gray-700 font-semibold">Tochukwu J. Ozo-Osiedo</h3>
+                    </div>
+
+                    <div class="flex gap-2 text-gray-400 pb-5 mx-5">
+                        <i class="fa-solid fa-location-dot text-sm pt-1.5"></i>
+                        <h3>Delta</h3>
+                    </div>
+
+                    <div class="w-auto h-16 rounded-2xl bg-gray-100 flex justify-between pt-3 mb-5 mx-4">
+                        <div class="px-2 sm:px-4">
+                            <h5 class="text-orange-800 text-xs font-semibold pb-1">Min. Order</h5>
+                            <div class="flex gap-2">
+                                <i class="fa-solid fa-scale-balanced text-green-700 text-xs pt-1"></i>
+                                <h4 class="text-slate-800 text-sm font-bold">67 heads</h4>
+                            </div>
+                        </div>
+
+                        <div class="px-2 sm:px-4">
+                            <h5 class="text-orange-800 text-xs font-semibold pb-1">Availability</h5>
+                            <div class="flex gap-2">
+                                <i class="fa-solid fa-cube text-green-600 text-xs pt-1.5"></i>
+                                <h4 class="text-slate-800 text-sm font-bold">120 heads</h4>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-2 mx-4">
+                        <button class="flex-1 flex gap-2 justify-center px-2 sm:px-4 rounded-2xl py-2.5 bg-green-800 text-white">
+                            <i class="fa-solid fa-eye pt-1 text-sm"></i>
+                            <a href="#" class="font-bold text-sm">Details</a>
+                        </button>
+
+                        <button class="flex-1 flex gap-2 justify-center px-2 sm:px-4 rounded-2xl py-2.5 border-2 border-green-800 text-green-700">
+                            <i class="fa-regular fa-comment pt-1"></i>
+                            <a href="#" class="font-bold text-sm">Negotiate</a>
+                        </button>
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT 2 -->
+                <div class="w-full min-w-0 shadow rounded-2xl pb-4">
+
+                    <img src="picture/3becc740-52ad-4944-87fc-01f2c846d22b_web-for-kids.png"
+                        alt="" class="w-full h-50 object-cover rounded-t-2xl">
+
+                    <div class="mx-5">
+                        <h2 class="font-bold text-lg pt-5">Frederique Ziemann</h2>
+
+                        <div class="flex gap-2 pb-5">
+                            <h2 class="font-bold text-xl">₦3,400</h2>
+                            <p class="font-semibold text-xs pt-2 text-gray-400">per Head</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-2 pb-1 mx-5">
+                        <i class="fa-solid fa-tractor text-orange-800 text-xs pt-1.5"></i>
+                        <h3 class="text-gray-700 font-semibold">Tochukwu J. Ozo-Osiedo</h3>
+                    </div>
+
+                    <div class="flex gap-2 text-gray-400 pb-5 mx-5">
+                        <i class="fa-solid fa-location-dot text-sm pt-1.5"></i>
+                        <h3>Delta</h3>
+                    </div>
+
+                    <div class="w-auto h-16 rounded-2xl bg-gray-100 flex justify-between pt-3 mb-5 mx-4">
+                        <div class="px-2 sm:px-4">
+                            <h5 class="text-orange-800 text-xs font-semibold pb-1">Min. Order</h5>
+                            <div class="flex gap-2">
+                                <i class="fa-solid fa-scale-balanced text-green-700 text-xs pt-1"></i>
+                                <h4 class="text-slate-800 text-sm font-bold">67 heads</h4>
+                            </div>
+                        </div>
+
+                        <div class="px-2 sm:px-4">
+                            <h5 class="text-orange-800 text-xs font-semibold pb-1">Availability</h5>
+                            <div class="flex gap-2">
+                                <i class="fa-solid fa-cube text-green-600 text-xs pt-1.5"></i>
+                                <h4 class="text-slate-800 text-sm font-bold">120 heads</h4>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-2 mx-4">
+                        <button class="flex-1 flex gap-2 justify-center px-2 sm:px-4 rounded-2xl py-2.5 bg-green-800 text-white">
+                            <i class="fa-solid fa-eye pt-1 text-sm"></i>
+                            <a href="#" class="font-bold text-sm">Details</a>
+                        </button>
+
+                        <button class="flex-1 flex gap-2 justify-center px-2 sm:px-4 rounded-2xl py-2.5 border-2 border-green-800 text-green-700">
+                            <i class="fa-regular fa-comment pt-1"></i>
+                            <a href="#" class="font-bold text-sm">Negotiate</a>
+                        </button>
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT 3 -->
+                <div class="w-full min-w-0 shadow rounded-2xl pb-4">
+
+                    <img src="picture/3becc740-52ad-4944-87fc-01f2c846d22b_web-for-kids.png"
+                        alt="" class="w-full h-50 object-cover rounded-t-2xl">
+
+                    <div class="mx-5">
+                        <h2 class="font-bold text-lg pt-5">Frederique Ziemann</h2>
+
+                        <div class="flex gap-2 pb-5">
+                            <h2 class="font-bold text-xl">₦3,400</h2>
+                            <p class="font-semibold text-xs pt-2 text-gray-400">per Head</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-2 pb-1 mx-5">
+                        <i class="fa-solid fa-tractor text-orange-800 text-xs pt-1.5"></i>
+                        <h3 class="text-gray-700 font-semibold">Tochukwu J. Ozo-Osiedo</h3>
+                    </div>
+
+                    <div class="flex gap-2 text-gray-400 pb-5 mx-5">
+                        <i class="fa-solid fa-location-dot text-sm pt-1.5"></i>
+                        <h3>Delta</h3>
+                    </div>
+
+                    <div class="w-auto h-16 rounded-2xl bg-gray-100 flex justify-between pt-3 mb-5 mx-4">
+                        <div class="px-2 sm:px-4">
+                            <h5 class="text-orange-800 text-xs font-semibold pb-1">Min. Order</h5>
+                            <div class="flex gap-2">
+                                <i class="fa-solid fa-scale-balanced text-green-700 text-xs pt-1"></i>
+                                <h4 class="text-slate-800 text-sm font-bold">67 heads</h4>
+                            </div>
+                        </div>
+
+                        <div class="px-2 sm:px-4">
+                            <h5 class="text-orange-800 text-xs font-semibold pb-1">Availability</h5>
+                            <div class="flex gap-2">
+                                <i class="fa-solid fa-cube text-green-600 text-xs pt-1.5"></i>
+                                <h4 class="text-slate-800 text-sm font-bold">120 heads</h4>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-2 mx-4">
+                        <button class="flex-1 flex gap-2 justify-center px-2 sm:px-4 rounded-2xl py-2.5 bg-green-800 text-white">
+                            <i class="fa-solid fa-eye pt-1 text-sm"></i>
+                            <a href="#" class="font-bold text-sm">Details</a>
+                        </button>
+
+                        <button class="flex-1 flex gap-2 justify-center px-2 sm:px-4 rounded-2xl py-2.5 border-2 border-green-800 text-green-700">
+                            <i class="fa-regular fa-comment pt-1"></i>
+                            <a href="#" class="font-bold text-sm">Negotiate</a>
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    
+    <div class="min-h-80 bg-emerald-950 p-6 md:p-0">
+
+        <div class="flex flex-col md:flex-row gap-8 md:gap-5">
+
+            <div class="w-full md:w-110 pt-5 md:pt-15 px-2 md:px-8">
+
+                <div class="flex gap-2 text-xl font-bold pb-6">
+                    <h4 class="text-lime-700">Agrobase</h4>
+                    <h4 class="text-orange-500">Capital</h4>
+                </div>
+
+                <p class="text-xs text-gray-400 pb-8 md:pb-20">
+                    A digital marketplace connecting farmers directly with buyers, exporters, manufacturers, and consumers, building wider, better markets for every harvest.
+                </p>
+
+                <p class="text-xs text-gray-500">
+                    © 2026 Agrobase Capital. All rights reserved.
+                </p>
+
+            </div>
+
+
+            <div class="flex flex-wrap gap-10 md:gap-20 lg:gap-98">
+
+                <div class="pt-2 md:pt-15">
+                    <h3 class="text-white">Platform</h3>
+                    <a href="#" class="text-gray-400 text-xs">About Us</a><br>
+                    <a href="#" class="text-gray-400 text-xs">Solutions</a><br>
+                    <a href="#" class="text-gray-400 text-xs">Marketplace</a>
+                </div>
+
+                <div class="pt-2 md:pt-15">
+                    <h3 class="text-white">Contact</h3>
+                    <p class="text-gray-400 text-xs">Abuja & Lagos, Nigeria</p>
+                    <p class="text-gray-400 text-xs">support@agrobasecapital.com</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
